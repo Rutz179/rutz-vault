@@ -1,0 +1,41 @@
+{
+  "id": "rutz-vault",
+  "title": "Rutz's Vault",
+  "description": "Log in with Patreon inside Foundry and copy the install links of the Rutz modules you own. Paste once on the Setup screen; Foundry keeps them updated. Shows what is installed and what has an update. / Foundry 안에서 Patreon으로 로그인하고, 가진 Rutz 모듈의 설치 주소를 복사합니다.",
+  "version": "1.1.0",
+  "authors": [
+    {
+      "name": "Rutz (rutz179)",
+      "discord": ".ruttz",
+      "url": "https://www.patreon.com/Rutz179"
+    }
+  ],
+  "url": "https://github.com/Rutz179/rutz-vault",
+  "manifest": "https://github.com/Rutz179/rutz-vault/releases/latest/download/module.json",
+  "download": "https://github.com/Rutz179/rutz-vault/releases/download/v1.1.0/module.zip",
+  "bugs": "https://github.com/Rutz179/rutz-vault/issues",
+  "readme": "https://github.com/Rutz179/rutz-vault#readme",
+  "changelog": "https://github.com/Rutz179/rutz-vault/releases",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/hub.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ko",
+      "name": "한국어",
+      "path": "lang/ko.json"
+    }
+  ]
+}
